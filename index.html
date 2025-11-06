@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personagem da Disney</title>
+    <style>
+        body {
+            display: flex; /* Usamos flexbox para centralizar melhor */
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            font-family: Arial, sans-serif;
+            padding: 20px;
+        }
+
+        #personagem img {
+            max-width: 300px;
+            height: auto;
+            border: 2px solid #333;
+            border-radius: 10px;
+            margin-top: 20px;
+        }
+
+        button {
+            padding: 10px 20px;
+            font-size: 16px;
+            cursor: pointer;
+            background-color: #007bff;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            margin-top: 15px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Personagem da Disney</h1>
+    
+    <button id="botaoSortear" onclick="chamar()">
+        Sortear Personagem Aleatório
+    </button>
+
+    <div id="nome">
+        <p>Clique no botão para sortear um personagem!</p>
+    </div>
+
+    <div id="personagem">
+        </div>
+    
+    <script src="main.js"></script>
+</body>
+</html>
